@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Screen</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            height: 100vh;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        header {
+            width: 100%;
+            padding: 16px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu-icon {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+        }
+        .button-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            width: 90%;
+            max-width: 600px;
+        }
+        .button {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #1e1e1e;
+            border: none;
+            border-radius: 8px;
+            padding: 16px;
+            transition: transform 0.2s, background-color 0.2s;
+            cursor: pointer;
+        }
+        .button:hover {
+            transform: scale(1.05);
+            background-color: #333333;
+        }
+        .button img {
+            width: 64px;
+            height: 64px;
+            margin-bottom: 8px;
+        }
+        footer {
+            padding: 16px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            .button-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="menu-icon">☰</div>
+        <h1>App Title</h1>
+        <div class="menu-icon">&#8203;</div> <!-- Placeholder for symmetry -->
+    </header>
+    <div class="button-container">
+        <button class="button" onclick="window.open('page1.html', '_self')">
+            <img src="icon1.png" alt="Icon 1">
+            <span>Button 1</span>
+        </button>
+        <button class="button" onclick="window.open('page2.html', '_self')">
+            <img src="icon2.png" alt="Icon 2">
+            <span>Button 2</span>
+        </button>
+        <button class="button" onclick="window.open('page3.html', '_self')">
+            <img src="icon3.png" alt="Icon 3">
+            <span>Button 3</span>
+        </button>
+        <button class="button" onclick="window.open('page4.html', '_self')">
+            <img src="icon4.png" alt="Icon 4">
+            <span>Button 4</span>
+        </button>
+        <button class="button" onclick="window.open('page5.html', '_self')">
+            <img src="icon5.png" alt="Icon 5">
+            <span>Button 5</span>
+        </button>
+        <button class="button" onclick="window.open('page6.html', '_self')">
+            <img src="icon6.png" alt="Icon 6">
+            <span>Button 6</span>
+        </button>
+        <button class="button" onclick="window.open('page7.html', '_self')">
+            <img src="icon7.png" alt="Icon 7">
+            <span>Button 7</span>
+        </button>
+        <button class="button" onclick="window.open('page8.html', '_self')">
+            <img src="icon8.png" alt="Icon 8">
+            <span>Button 8</span>
+        </button>
+    </div>
+    <footer>
+        <p>Footer Text</p>
+    </footer>
+</body>
+</html>
